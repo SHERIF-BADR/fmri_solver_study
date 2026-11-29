@@ -1,0 +1,35 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets
+data/
+nilearn_data/
+
+# Generated outputs
+results/
+*.png
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Separate old implementation
+/LogisticRegression/
+
+# Old experimental results
+notebooks/approach1_*.pdf
+
+# Generated package metadata
+*.egg-info/
