@@ -21,6 +21,8 @@ results/
 # IDE
 .vscode/
 
+notebooks/
+
 # OS
 .DS_Store
 Thumbs.db
